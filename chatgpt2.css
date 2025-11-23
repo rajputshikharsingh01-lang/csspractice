@@ -1,0 +1,35 @@
+h2{
+    border-color: red;
+    border-radius: 2px;
+    border-style: dashed;
+    height: 100px;
+    width: 200px;
+    background-color: aqua;
+    text-align: center;
+}
+*{
+    background-color: blueviolet;
+    text-align: center;
+
+}
+label{
+    background-color: aqua;
+    border: 3px solid green;
+    border-radius: 3px;
+}
+div{
+    height: 250px;
+    width: 200px;
+    background-color: blue;
+    border: 5px solid red;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+#boss{background-color: black;
+    color: aqua;
+    text-align: center;
+    border-radius: 3px;
+    border: 3px solid red;
+
+}
